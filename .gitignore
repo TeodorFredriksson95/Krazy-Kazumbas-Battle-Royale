@@ -1,0 +1,70 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Ll]ogs/
+
+# Asset Store tools
+**/[Aa]ssets/[Aa]sset[Ss]tore[Tt]ools/
+
+# Plastic SCM
+/[Aa]ssets/[Pp]lugins/PlasticSCM*
+
+# Private files
+*.private
+*.private.meta
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Unity generated project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash and system info
+sysinfo.txt
+crashlytics-build.properties
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# Addressables / StreamingAssets
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+**/[Aa]ssets/[Ss]treaming[Aa]ssets/*/aa/*
+**/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.meta
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Misc
+UIElementsSchema
+~UnityDirMonSyncFile~*

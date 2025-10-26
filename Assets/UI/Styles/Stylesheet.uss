@@ -1,0 +1,96 @@
+.rounded-button {
+    width: 200px;
+    background-color: rgb(248, 216, 8);
+    color: rgb(0, 0, 0);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-left-color: rgba(0, 226, 255, 0.61);
+    border-right-color: rgba(0, 226, 255, 0.61);
+    border-top-color: rgba(0, 226, 255, 0.61);
+    border-bottom-color: rgba(0, 226, 255, 0.61);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    -unity-font-style: bold;
+}
+
+.rounded-button:hover {
+    background-color: rgb(0, 226, 255);
+}
+
+.rounded-button:active {
+    background-color: rgb(248, 184, 8);
+}
+
+.border-style {
+    border-left-color: rgb(0, 226, 255);
+    border-right-color: rgb(0, 226, 255);
+    border-top-color: rgb(0, 226, 255);
+    border-bottom-color: rgb(0, 226, 255);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+DropdownField > .unity-base-field__input {
+    color: black;
+    font-weight: bold;
+    background-color: white;
+}
+
+TextField > .unity-base-field__input {
+    color: black;
+}
+
+.create-lobby-btn:hover {
+    background-color: rgb(248, 184, 8);
+}
+
+.create-lobby-btn {
+    align-content: flex-start;
+    justify-content: flex-end;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    -unity-font-style: bold;
+    font-size: 20px;
+    margin-left: 4px;
+    margin-bottom: 2px;
+    margin-top: auto;
+    background-color: rgb(248, 216, 8);
+}
+
+.header-row {
+    align-items: center;
+    flex-direction: row;
+    padding-top: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+}
+
+.close-button {
+    position: absolute;
+    top: 61px;
+    left: 1526px;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-bottom-left-radius: 100px;
+    background-color: rgb(0, 0, 0);
+    height: 36px;
+    width: 39px;
+}

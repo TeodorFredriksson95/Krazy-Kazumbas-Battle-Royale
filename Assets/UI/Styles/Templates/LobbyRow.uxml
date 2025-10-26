@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="LobbyRow" style="flex-grow: 1; flex-direction: row; align-items: center; padding-top: 8px; padding-right: 8px; padding-bottom: 8px; padding-left: 8px;">
+        <ui:Label text="NO NOOBS ALLOWED!!" name="LobbyNameText" style="color: rgb(255, 255, 255); width: 30%;" />
+        <ui:Label text="Free For All&#x9;" name="ModeText" style="color: rgb(255, 255, 255); width: 15%;" />
+        <ui:Label text="1/4" name="PlayersText" style="color: rgb(255, 255, 255); width: 12%;" />
+        <ui:Label text="Faerie Fire Festival" name="MapText" style="color: rgb(255, 255, 255); width: 20%;" />
+        <ui:Button text="Join Lobby" name="JoinBtn" class="rounded-button" style="width: 15%;" />
+    </ui:VisualElement>
+</ui:UXML>

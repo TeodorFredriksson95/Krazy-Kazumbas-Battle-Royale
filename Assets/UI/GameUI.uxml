@@ -1,0 +1,70 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="LobbyRow" src="project://database/Assets/UI/Styles/Templates/LobbyRow.uxml?fileID=9197481963319205126&amp;guid=967daf0eeb44a94478449fe92f2ccbf9&amp;type=3#LobbyRow" />
+    <Style src="project://database/Assets/UI/Styles/Stylesheet.uss?fileID=7433441132597879392&amp;guid=b1da119b935e4ca4494ea17c047881b3&amp;type=3#Stylesheet" />
+    <ui:VisualElement name="MainBackground" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); width: 100%; height: 100%; position: absolute; -unity-background-scale-mode: stretch-to-fill; flex-direction: row; justify-content: center; align-content: center;">
+        <ui:VisualElement name="CreateJoinLobbyButtonContainer" style="flex-grow: 1; align-self: center; justify-content: space-between; flex-direction: row; background-size: 100% 100%; background-color: rgba(0, 0, 0, 0); width: auto; height: auto; max-width: 50%; max-height: 20%; -unity-text-align: upper-left; align-items: center; position: relative; min-width: auto; min-height: auto; color: rgba(27, 27, 27, 0); display: flex;">
+            <ui:Button text="Create Lobby" name="CreateLobbyBtn" class="rounded-button" />
+            <ui:Button text="Join Lobby" name="JoinLobbyBtn" class="rounded-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="CreateLobbyWindow" style="position: absolute; width: 100%; height: 100%; justify-content: center; align-self: auto; align-content: auto; align-items: center; display: none; top: 0; left: -1px; color: rgb(255, 255, 255);">
+            <ui:VisualElement name="CreateLobbyPanel" class="border-style" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.84); width: 100%; height: 100%; max-height: 80%; max-width: 65%; display: flex; overflow: hidden;">
+                <ui:Label text="Create Lobby" name="CreateLobbyText" style="background-color: rgb(233, 124, 21); font-size: 20px; color: rgb(22, 22, 22); -unity-font-style: bold; -unity-text-align: upper-center; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0;" />
+                <ui:VisualElement name="CreateLobbyContentsContainer" style="flex-grow: 1; flex-direction: row; display: flex;">
+                    <ui:VisualElement name="CreateLobbyLeftContainer" style="flex-grow: 1; max-width: 50%; padding-top: 8px; padding-right: 8px; padding-bottom: 8px; padding-left: 8px;">
+                        <ui:TextField label="Lobby Name" name="LobbyNameInput" password="false" style="flex-direction: column; color: rgb(255, 255, 255); -unity-font-style: bold;" />
+                        <ui:DropdownField label="Amount of Players" choices="1,2,3,4" name="AmountPlayersInput" style="flex-direction: column; color: rgb(255, 255, 255); -unity-font-style: bold; background-repeat: no-repeat no-repeat;" />
+                        <ui:DropdownField label="Game Mode" choices="Free For All,Deathmath,2v2,Solo" name="GameModeInput" style="flex-direction: column; color: rgb(255, 255, 255); -unity-font-style: bold; background-repeat: no-repeat no-repeat;" />
+                        <ui:VisualElement name="VisualElement" style="flex-grow: 0; max-width: initial; max-height: initial; align-content: auto; align-items: flex-start; display: flex;">
+                            <ui:Toggle label="Private" name="PrivateToggle" style="color: rgb(255, 255, 255); -unity-font-style: bold; align-items: stretch;" />
+                            <ui:Toggle label="Public" name="PublicToggle" style="color: rgb(255, 255, 255); -unity-font-style: bold; align-items: stretch;" />
+                        </ui:VisualElement>
+                        <ui:TextField label="Password (Optional)" name="LobbyNameInput" style="flex-direction: column; color: rgb(255, 255, 255); -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="CreateLobbyRightContainer" style="flex-grow: 1; max-width: 50%; padding-top: 8px; padding-right: 8px; padding-bottom: 8px; padding-left: 8px;">
+                        <ui:VisualElement name="MapContainer" style="flex-grow: 1; max-height: 50%; flex-shrink: 0;">
+                            <ui:Label text="Map" name="MapTitle" style="color: rgb(255, 255, 255); -unity-font-style: bold;" />
+                            <ui:VisualElement name="MapImageContainer" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/placeholder_map_image.jpg?fileID=2800000&amp;guid=ba53a66466db99c49a69de51e15fb118&amp;type=3#placeholder_map_image&quot;); border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-right-radius: 5px; border-bottom-left-radius: 5px; border-left-color: rgb(0, 203, 209); border-right-color: rgb(0, 203, 209); border-top-color: rgb(0, 203, 209); border-bottom-color: rgb(0, 203, 209); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; justify-content: flex-start; align-items: center; -unity-background-image-tint-color: rgba(255, 255, 255, 0.76); flex-shrink: 0;" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="MapThumbnailContainer" style="flex-grow: 1; max-height: 25%; margin-top: 10px; background-color: rgba(255, 23, 23, 0); flex-direction: row;">
+                            <ui:VisualElement name="Thumbnail_01" style="flex-grow: 1; margin-top: 2px; margin-right: 4px; margin-bottom: 2px; margin-left: 4px; background-image: url(&quot;project://database/Assets/Art/placeholder_map_thumbnail_1.jpg?fileID=2800000&amp;guid=7b59f3cebb494e3429d4f00f6647568c&amp;type=3#placeholder_map_thumbnail_1&quot;);" />
+                            <ui:VisualElement name="Thumbnail_02" style="flex-grow: 1; margin-top: 2px; margin-right: 4px; margin-bottom: 2px; margin-left: 4px; background-image: url(&quot;project://database/Assets/Art/placeholder_map_thumbnail_2.jpg?fileID=2800000&amp;guid=87c6761aeb95df24587872cf316d93d5&amp;type=3#placeholder_map_thumbnail_2&quot;);" />
+                            <ui:VisualElement name="Thumbnail_03" style="flex-grow: 1; margin-top: 2px; margin-right: 4px; margin-bottom: 2px; margin-left: 4px; background-image: url(&quot;project://database/Assets/Art/placeholder_map_thumbnail_3.jpg?fileID=2800000&amp;guid=f6ee97882cd705349a18c31fc13190bf&amp;type=3#placeholder_map_thumbnail_3&quot;);" />
+                        </ui:VisualElement>
+                        <ui:Button text="Create Lobby" name="CreateLobby" class="create-lobby-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button text="X" name="CloseCreateLobbyBtn" class="close-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="LobbiesListWindow" style="position: absolute; width: 100%; height: 100%; justify-content: center; align-self: auto; align-content: auto; align-items: center; display: none; top: 0; left: -1px;">
+            <ui:VisualElement name="JoinLobbyPanel" class="border-style" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.84); width: 100%; height: 100%; max-height: 80%; max-width: 65%; display: flex; overflow: hidden; border-left-color: rgba(0, 0, 0, 0.55); border-right-color: rgba(0, 0, 0, 0.55); border-top-color: rgba(0, 0, 0, 0.55); border-bottom-color: rgba(0, 0, 0, 0.55);">
+                <ui:Label text="Join Lobby" name="JoinLobbyText" style="background-color: rgb(233, 124, 21); font-size: 20px; color: rgb(22, 22, 22); -unity-font-style: bold; -unity-text-align: upper-center; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0;" />
+                <ui:VisualElement name="JoinLobbyContentContainer" style="flex-grow: 1; flex-direction: column; display: flex;">
+                    <ui:VisualElement name="TopContainer" style="flex-grow: 1; max-height: 15%; flex-direction: row; justify-content: flex-start; align-items: flex-start;">
+                        <ui:TextField label="Search" placeholder-text="filler text" name="SearchInput" style="min-height: auto; max-height: none; flex-direction: column; background-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); width: 40%; justify-content: flex-start; align-items: stretch; margin-right: 4px; margin-left: 40px; overflow: hidden;" />
+                        <ui:VisualElement name="FilterContainer" style="flex-grow: 1; flex-direction: row; justify-content: center;">
+                            <ui:DropdownField label="Game Mode" name="GameModeFilter" style="color: rgb(255, 255, 255); flex-direction: column; max-height: none; min-height: 50px;" />
+                            <ui:DropdownField label="Players" name="PlayersAmountFilter" style="color: rgb(255, 255, 255); flex-direction: column; max-height: none; min-height: 50px;" />
+                            <ui:DropdownField label="Map" name="MapFilter" style="color: rgb(255, 255, 255); flex-direction: column; max-height: none; min-height: 50px;" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="AvailableLobbiesContainer" style="flex-grow: 1; width: 17%; height: auto; max-height: 70%; max-width: 90%; margin-top: auto; margin-right: auto; margin-bottom: auto; margin-left: auto; min-width: 90%; min-height: 70%; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255);">
+                        <ui:VisualElement name="HeaderContainer" class="header-row" style="flex-direction: column; align-items: flex-start; overflow: hidden;">
+                            <ui:VisualElement name="HeaderRow" class="header-row" style="flex-grow: 1; width: 100%; border-bottom-width: 1px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255);">
+                                <ui:Label text="Name" name="LobbyNameText" style="color: rgb(255, 255, 255); width: 30%;" />
+                                <ui:Label text="Mode" name="ModeText" style="color: rgb(255, 255, 255); width: 15%;" />
+                                <ui:Label text="Players" name="PlayersText" style="color: rgb(255, 255, 255); width: 12%;" />
+                                <ui:Label text="Map" name="MapText" style="color: rgb(255, 255, 255); width: 20%;" />
+                                <ui:Label text="joinbtnwidthplaceholder" name="JoinBtnPlaceholder" style="color: rgb(255, 255, 255); width: auto;" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:ScrollView name="LobbyListContainer" style="flex-direction: column;">
+                            <ui:Instance template="LobbyRow" name="LobbyRow" />
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button text="x" name="CloseLobbiesListBtn" class="close-button" style="color: rgb(255, 255, 255); display: flex; top: 70px; left: 1537px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
